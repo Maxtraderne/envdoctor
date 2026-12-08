@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envdoctor"
+version = "0.1.0"
+description = "Zero-dependency .env linter, schema validator, secret-leak guard, and .env.example syncer for developers and CI pipelines."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Maxtraderne"}
+]
+keywords = ["dotenv", "env", "linter", "security", "secrets", "cli", "devops", "ci"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Security",
+]
+
+[project.scripts]
+envdoctor = "envdoctor.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Maxtraderne/envdoctor"
+Repository = "https://github.com/Maxtraderne/envdoctor"
+Issues = "https://github.com/Maxtraderne/envdoctor/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
